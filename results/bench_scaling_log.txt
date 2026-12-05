@@ -1,0 +1,399 @@
+﻿AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD | 6 núcleos / 12 hilos | RAM 32 GB | numba 0.66.0 (default) | python 3.13.1
+=== suite scale_strong ===
+[random-1024/s0] V=682,194 E=2,525,882  seq T=132.9 ms cost=1961.60 exp=460,480
+  adaptive P= 1 m=auto T=    145.9 ms  S= 0.91  exp x1.07
+  batch    P= 1 m=  64 T=    153.1 ms  S= 0.87  exp x1.01
+  adaptive P= 2 m=auto T=     84.2 ms  S= 1.58  exp x1.09
+  batch    P= 2 m=  64 T=     93.1 ms  S= 1.43  exp x1.05
+  adaptive P= 3 m=auto T=     65.2 ms  S= 2.04  exp x1.08
+  batch    P= 3 m=  64 T=     80.4 ms  S= 1.65  exp x1.13
+  adaptive P= 4 m=auto T=     83.7 ms  S= 1.59  exp x1.09
+  batch    P= 4 m=  64 T=     83.1 ms  S= 1.60  exp x1.23
+  adaptive P= 5 m=auto T=     77.6 ms  S= 1.71  exp x1.10
+  batch    P= 5 m=  64 T=     76.9 ms  S= 1.73  exp x1.35
+  adaptive P= 6 m=auto T=     74.2 ms  S= 1.79  exp x1.09
+  batch    P= 6 m=  64 T=     78.6 ms  S= 1.69  exp x1.47
+  adaptive P= 7 m=auto T=     80.1 ms  S= 1.66  exp x1.10
+  batch    P= 7 m=  64 T=     81.9 ms  S= 1.62  exp x1.64
+  adaptive P= 8 m=auto T=    105.9 ms  S= 1.25  exp x1.11
+  batch    P= 8 m=  64 T=     91.9 ms  S= 1.45  exp x1.80
+  adaptive P= 9 m=auto T=     86.4 ms  S= 1.54  exp x1.12
+  batch    P= 9 m=  64 T=     92.6 ms  S= 1.43  exp x1.99
+  adaptive P=10 m=auto T=     87.3 ms  S= 1.52  exp x1.13
+  batch    P=10 m=  64 T=     94.0 ms  S= 1.41  exp x2.13
+  adaptive P=11 m=auto T=     85.5 ms  S= 1.55  exp x1.14
+  batch    P=11 m=  64 T=     95.9 ms  S= 1.39  exp x2.29
+  adaptive P=12 m=auto T=     85.0 ms  S= 1.56  exp x1.16
+  batch    P=12 m=  64 T=     92.2 ms  S= 1.44  exp x2.45
+  adaptive P=16 m=auto T=    131.9 ms  S= 1.01  exp x1.24
+  batch    P=16 m=  64 T=    158.1 ms  S= 0.84  exp x3.08
+  adaptive P=24 m=auto T=    153.2 ms  S= 0.87  exp x1.45
+  batch    P=24 m=  64 T=    218.0 ms  S= 0.61  exp x4.22
+[random-1024/s1] V=681,607 E=2,516,054  seq T=122.8 ms cost=1946.06 exp=415,386
+  adaptive P= 1 m=auto T=    130.4 ms  S= 0.94  exp x1.07
+  batch    P= 1 m=  64 T=    139.3 ms  S= 0.88  exp x1.01
+  adaptive P= 2 m=auto T=     81.2 ms  S= 1.51  exp x1.09
+  batch    P= 2 m=  64 T=     88.5 ms  S= 1.39  exp x1.06
+  adaptive P= 3 m=auto T=     60.1 ms  S= 2.04  exp x1.09
+  batch    P= 3 m=  64 T=     62.6 ms  S= 1.96  exp x1.15
+  adaptive P= 4 m=auto T=     72.6 ms  S= 1.69  exp x1.10
+  batch    P= 4 m=  64 T=     82.0 ms  S= 1.50  exp x1.26
+  adaptive P= 5 m=auto T=     69.8 ms  S= 1.76  exp x1.10
+  batch    P= 5 m=  64 T=     74.9 ms  S= 1.64  exp x1.42
+  adaptive P= 6 m=auto T=     72.0 ms  S= 1.71  exp x1.11
+  batch    P= 6 m=  64 T=     74.8 ms  S= 1.64  exp x1.57
+  adaptive P= 7 m=auto T=     65.8 ms  S= 1.87  exp x1.12
+  batch    P= 7 m=  64 T=     75.6 ms  S= 1.62  exp x1.74
+  adaptive P= 8 m=auto T=     71.8 ms  S= 1.71  exp x1.13
+  batch    P= 8 m=  64 T=     81.1 ms  S= 1.51  exp x1.94
+  adaptive P= 9 m=auto T=     72.2 ms  S= 1.70  exp x1.14
+  batch    P= 9 m=  64 T=     82.2 ms  S= 1.49  exp x2.12
+  adaptive P=10 m=auto T=     73.9 ms  S= 1.66  exp x1.16
+  batch    P=10 m=  64 T=     83.3 ms  S= 1.47  exp x2.30
+  adaptive P=11 m=auto T=     75.2 ms  S= 1.63  exp x1.18
+  batch    P=11 m=  64 T=     87.9 ms  S= 1.40  exp x2.52
+  adaptive P=12 m=auto T=     76.3 ms  S= 1.61  exp x1.19
+  batch    P=12 m=  64 T=     89.0 ms  S= 1.38  exp x2.70
+  adaptive P=16 m=auto T=    124.0 ms  S= 0.99  exp x1.27
+  batch    P=16 m=  64 T=    154.2 ms  S= 0.80  exp x3.50
+  adaptive P=24 m=auto T=    149.7 ms  S= 0.82  exp x1.53
+  batch    P=24 m=  64 T=    225.6 ms  S= 0.54  exp x4.84
+[random-2048/s0] V=2,726,753 E=10,069,644  seq T=612.2 ms cost=3852.34 exp=1,726,559
+  adaptive P= 1 m=auto T=    737.2 ms  S= 0.83  exp x1.04
+  batch    P= 1 m=  64 T=    740.4 ms  S= 0.83  exp x1.00
+  adaptive P= 2 m=auto T=    350.3 ms  S= 1.75  exp x1.06
+  batch    P= 2 m=  64 T=    394.6 ms  S= 1.55  exp x1.02
+  adaptive P= 3 m=auto T=    298.9 ms  S= 2.05  exp x1.07
+  batch    P= 3 m=  64 T=    338.4 ms  S= 1.81  exp x1.03
+  adaptive P= 4 m=auto T=    291.4 ms  S= 2.10  exp x1.08
+  batch    P= 4 m=  64 T=    301.5 ms  S= 2.03  exp x1.08
+  adaptive P= 5 m=auto T=    265.9 ms  S= 2.30  exp x1.08
+  batch    P= 5 m=  64 T=    286.1 ms  S= 2.14  exp x1.09
+  adaptive P= 6 m=auto T=    259.8 ms  S= 2.36  exp x1.08
+  batch    P= 6 m=  64 T=    268.0 ms  S= 2.28  exp x1.13
+  adaptive P= 7 m=auto T=    250.2 ms  S= 2.45  exp x1.08
+  batch    P= 7 m=  64 T=    267.4 ms  S= 2.29  exp x1.18
+  adaptive P= 8 m=auto T=    274.9 ms  S= 2.23  exp x1.09
+  batch    P= 8 m=  64 T=    259.1 ms  S= 2.36  exp x1.24
+  adaptive P= 9 m=auto T=    244.1 ms  S= 2.51  exp x1.08
+  batch    P= 9 m=  64 T=    238.5 ms  S= 2.57  exp x1.29
+  adaptive P=10 m=auto T=    232.7 ms  S= 2.63  exp x1.09
+  batch    P=10 m=  64 T=    224.9 ms  S= 2.72  exp x1.36
+  adaptive P=11 m=auto T=    230.5 ms  S= 2.66  exp x1.08
+  batch    P=11 m=  64 T=    227.7 ms  S= 2.69  exp x1.44
+  adaptive P=12 m=auto T=    251.4 ms  S= 2.44  exp x1.10
+  batch    P=12 m=  64 T=    244.8 ms  S= 2.50  exp x1.52
+  adaptive P=16 m=auto T=    415.1 ms  S= 1.47  exp x1.11
+  batch    P=16 m=  64 T=    414.4 ms  S= 1.48  exp x1.88
+  adaptive P=24 m=auto T=    505.4 ms  S= 1.21  exp x1.17
+  batch    P=24 m=  64 T=    544.9 ms  S= 1.12  exp x2.66
+[random-2048/s1] V=2,726,758 E=10,080,622  seq T=583.1 ms cost=3858.40 exp=1,704,154
+  adaptive P= 1 m=auto T=    635.4 ms  S= 0.92  exp x1.04
+  batch    P= 1 m=  64 T=    660.2 ms  S= 0.88  exp x1.00
+  adaptive P= 2 m=auto T=    362.3 ms  S= 1.61  exp x1.06
+  batch    P= 2 m=  64 T=    384.4 ms  S= 1.52  exp x1.02
+  adaptive P= 3 m=auto T=    269.9 ms  S= 2.16  exp x1.07
+  batch    P= 3 m=  64 T=    284.0 ms  S= 2.05  exp x1.04
+  adaptive P= 4 m=auto T=    284.8 ms  S= 2.05  exp x1.08
+  batch    P= 4 m=  64 T=    304.5 ms  S= 1.91  exp x1.07
+  adaptive P= 5 m=auto T=    262.4 ms  S= 2.22  exp x1.08
+  batch    P= 5 m=  64 T=    282.9 ms  S= 2.06  exp x1.10
+  adaptive P= 6 m=auto T=    273.2 ms  S= 2.13  exp x1.09
+  batch    P= 6 m=  64 T=    281.5 ms  S= 2.07  exp x1.16
+  adaptive P= 7 m=auto T=    242.2 ms  S= 2.41  exp x1.08
+  batch    P= 7 m=  64 T=    251.5 ms  S= 2.32  exp x1.21
+  adaptive P= 8 m=auto T=    245.2 ms  S= 2.38  exp x1.09
+  batch    P= 8 m=  64 T=    252.0 ms  S= 2.31  exp x1.28
+  adaptive P= 9 m=auto T=    229.9 ms  S= 2.54  exp x1.09
+  batch    P= 9 m=  64 T=    246.2 ms  S= 2.37  exp x1.35
+  adaptive P=10 m=auto T=    230.8 ms  S= 2.53  exp x1.10
+  batch    P=10 m=  64 T=    230.4 ms  S= 2.53  exp x1.40
+  adaptive P=11 m=auto T=    232.8 ms  S= 2.51  exp x1.09
+  batch    P=11 m=  64 T=    232.8 ms  S= 2.50  exp x1.48
+  adaptive P=12 m=auto T=    250.3 ms  S= 2.33  exp x1.10
+  batch    P=12 m=  64 T=    250.7 ms  S= 2.33  exp x1.56
+  adaptive P=16 m=auto T=    391.5 ms  S= 1.49  exp x1.12
+  batch    P=16 m=  64 T=    402.4 ms  S= 1.45  exp x1.86
+  adaptive P=24 m=auto T=    467.5 ms  S= 1.25  exp x1.19
+  batch    P=24 m=  64 T=    534.8 ms  S= 1.09  exp x2.61
+[random-4096/s0] V=10,904,197 E=40,300,278  seq T=3006.3 ms cost=7681.29 exp=6,772,177
+  adaptive P= 1 m=auto T=   3365.4 ms  S= 0.89  exp x1.01
+  batch    P= 1 m=  64 T=   3499.9 ms  S= 0.86  exp x1.00
+  adaptive P= 2 m=auto T=   1718.9 ms  S= 1.75  exp x1.04
+  batch    P= 2 m=  64 T=   2103.9 ms  S= 1.43  exp x1.01
+  adaptive P= 3 m=auto T=   1385.7 ms  S= 2.17  exp x1.05
+  batch    P= 3 m=  64 T=   1403.7 ms  S= 2.14  exp x1.01
+  adaptive P= 4 m=auto T=   1228.8 ms  S= 2.45  exp x1.06
+  batch    P= 4 m=  64 T=   1375.4 ms  S= 2.19  exp x1.03
+  adaptive P= 5 m=auto T=   1124.0 ms  S= 2.67  exp x1.06
+  batch    P= 5 m=  64 T=   1223.7 ms  S= 2.46  exp x1.03
+  adaptive P= 6 m=auto T=   1022.7 ms  S= 2.94  exp x1.06
+  batch    P= 6 m=  64 T=   1154.2 ms  S= 2.60  exp x1.04
+  adaptive P= 7 m=auto T=    947.9 ms  S= 3.17  exp x1.07
+  batch    P= 7 m=  64 T=   1047.8 ms  S= 2.87  exp x1.06
+  adaptive P= 8 m=auto T=    916.6 ms  S= 3.28  exp x1.07
+  batch    P= 8 m=  64 T=    987.8 ms  S= 3.04  exp x1.08
+  adaptive P= 9 m=auto T=   1048.9 ms  S= 2.87  exp x1.07
+  batch    P= 9 m=  64 T=    915.2 ms  S= 3.28  exp x1.10
+  adaptive P=10 m=auto T=    948.9 ms  S= 3.17  exp x1.07
+  batch    P=10 m=  64 T=    863.6 ms  S= 3.48  exp x1.12
+  adaptive P=11 m=auto T=    851.7 ms  S= 3.53  exp x1.07
+  batch    P=11 m=  64 T=    934.2 ms  S= 3.22  exp x1.14
+  adaptive P=12 m=auto T=    829.9 ms  S= 3.62  exp x1.08
+  batch    P=12 m=  64 T=    886.0 ms  S= 3.39  exp x1.18
+  adaptive P=16 m=auto T=   1380.5 ms  S= 2.18  exp x1.08
+  batch    P=16 m=  64 T=   1230.9 ms  S= 2.44  exp x1.30
+  adaptive P=24 m=auto T=   1575.3 ms  S= 1.91  exp x1.10
+  batch    P=24 m=  64 T=   1539.5 ms  S= 1.95  exp x1.60
+[random-4096/s1] V=10,904,625 E=40,304,254  seq T=3005.5 ms cost=7662.97 exp=6,658,890
+  adaptive P= 1 m=auto T=   3498.2 ms  S= 0.86  exp x1.01
+  batch    P= 1 m=  64 T=   3441.7 ms  S= 0.87  exp x1.00
+  adaptive P= 2 m=auto T=   1682.8 ms  S= 1.79  exp x1.03
+  batch    P= 2 m=  64 T=   1909.1 ms  S= 1.57  exp x1.00
+  adaptive P= 3 m=auto T=   1199.3 ms  S= 2.51  exp x1.04
+  batch    P= 3 m=  64 T=   1377.9 ms  S= 2.18  exp x1.01
+  adaptive P= 4 m=auto T=   1176.4 ms  S= 2.55  exp x1.05
+  batch    P= 4 m=  64 T=   1506.3 ms  S= 2.00  exp x1.02
+  adaptive P= 5 m=auto T=   1069.1 ms  S= 2.81  exp x1.06
+  batch    P= 5 m=  64 T=   1328.4 ms  S= 2.26  exp x1.03
+  adaptive P= 6 m=auto T=   1005.2 ms  S= 2.99  exp x1.06
+  batch    P= 6 m=  64 T=   1181.9 ms  S= 2.54  exp x1.04
+  adaptive P= 7 m=auto T=    964.6 ms  S= 3.12  exp x1.06
+  batch    P= 7 m=  64 T=   1049.4 ms  S= 2.86  exp x1.06
+  adaptive P= 8 m=auto T=    913.1 ms  S= 3.29  exp x1.07
+  batch    P= 8 m=  64 T=    985.4 ms  S= 3.05  exp x1.08
+  adaptive P= 9 m=auto T=    865.2 ms  S= 3.47  exp x1.07
+  batch    P= 9 m=  64 T=    931.2 ms  S= 3.23  exp x1.09
+  adaptive P=10 m=auto T=    832.8 ms  S= 3.61  exp x1.07
+  batch    P=10 m=  64 T=    882.4 ms  S= 3.41  exp x1.12
+  adaptive P=11 m=auto T=    830.2 ms  S= 3.62  exp x1.07
+  batch    P=11 m=  64 T=    865.7 ms  S= 3.47  exp x1.14
+  adaptive P=12 m=auto T=    785.4 ms  S= 3.83  exp x1.07
+  batch    P=12 m=  64 T=    965.5 ms  S= 3.11  exp x1.17
+  adaptive P=16 m=auto T=   1276.4 ms  S= 2.35  exp x1.08
+  batch    P=16 m=  64 T=   1364.2 ms  S= 2.20  exp x1.30
+  adaptive P=24 m=auto T=   1564.1 ms  S= 1.92  exp x1.09
+  batch    P=24 m=  64 T=   1558.5 ms  S= 1.93  exp x1.62
+[random-8192/s0] V=43,615,381 E=161,269,076  seq T=18573.7 ms cost=15335.09 exp=27,082,512
+  adaptive P= 1 m=auto T=  21777.0 ms  S= 0.85  exp x1.00
+  batch    P= 1 m=  64 T=  22289.6 ms  S= 0.83  exp x1.00
+  adaptive P= 2 m=auto T=  10015.3 ms  S= 1.85  exp x1.01
+  batch    P= 2 m=  64 T=  11965.8 ms  S= 1.55  exp x1.00
+  adaptive P= 3 m=auto T=   7341.8 ms  S= 2.53  exp x1.02
+  batch    P= 3 m=  64 T=   8418.8 ms  S= 2.21  exp x1.00
+  adaptive P= 4 m=auto T=   6000.7 ms  S= 3.10  exp x1.03
+  batch    P= 4 m=  64 T=   7366.4 ms  S= 2.52  exp x1.01
+  adaptive P= 5 m=auto T=   5173.5 ms  S= 3.59  exp x1.04
+  batch    P= 5 m=  64 T=   7110.8 ms  S= 2.61  exp x1.01
+  adaptive P= 6 m=auto T=   5131.3 ms  S= 3.62  exp x1.04
+  batch    P= 6 m=  64 T=   6121.7 ms  S= 3.03  exp x1.01
+  adaptive P= 7 m=auto T=   4893.0 ms  S= 3.80  exp x1.05
+  batch    P= 7 m=  64 T=   5651.1 ms  S= 3.29  exp x1.02
+  adaptive P= 8 m=auto T=   4336.8 ms  S= 4.28  exp x1.05
+  batch    P= 8 m=  64 T=   5295.0 ms  S= 3.51  exp x1.02
+  adaptive P= 9 m=auto T=   4012.6 ms  S= 4.63  exp x1.05
+  batch    P= 9 m=  64 T=   4730.7 ms  S= 3.93  exp x1.03
+  adaptive P=10 m=auto T=   3819.1 ms  S= 4.86  exp x1.06
+  batch    P=10 m=  64 T=   4445.2 ms  S= 4.18  exp x1.04
+  adaptive P=11 m=auto T=   3628.0 ms  S= 5.12  exp x1.06
+  batch    P=11 m=  64 T=   4073.1 ms  S= 4.56  exp x1.04
+  adaptive P=12 m=auto T=   3864.8 ms  S= 4.81  exp x1.06
+  batch    P=12 m=  64 T=   3959.7 ms  S= 4.69  exp x1.05
+  adaptive P=16 m=auto T=   5052.6 ms  S= 3.68  exp x1.06
+  batch    P=16 m=  64 T=   5861.2 ms  S= 3.17  exp x1.09
+  adaptive P=24 m=auto T=   6443.1 ms  S= 2.88  exp x1.07
+  batch    P=24 m=  64 T=   6406.0 ms  S= 2.90  exp x1.18
+[random-8192/s1] V=43,626,654 E=161,343,682  seq T=18130.3 ms cost=15337.62 exp=27,111,372
+  adaptive P= 1 m=auto T=  20626.7 ms  S= 0.88  exp x1.00
+  batch    P= 1 m=  64 T=  21281.0 ms  S= 0.85  exp x1.00
+  adaptive P= 2 m=auto T=  10443.2 ms  S= 1.74  exp x1.01
+  batch    P= 2 m=  64 T=  11354.4 ms  S= 1.60  exp x1.00
+  adaptive P= 3 m=auto T=   7175.2 ms  S= 2.53  exp x1.02
+  batch    P= 3 m=  64 T=   8010.0 ms  S= 2.26  exp x1.00
+  adaptive P= 4 m=auto T=   6117.8 ms  S= 2.96  exp x1.03
+  batch    P= 4 m=  64 T=   7326.4 ms  S= 2.47  exp x1.01
+  adaptive P= 5 m=auto T=   5537.0 ms  S= 3.27  exp x1.04
+  batch    P= 5 m=  64 T=   6251.1 ms  S= 2.90  exp x1.01
+  adaptive P= 6 m=auto T=   4998.1 ms  S= 3.63  exp x1.04
+  batch    P= 6 m=  64 T=   6447.4 ms  S= 2.81  exp x1.01
+  adaptive P= 7 m=auto T=   4610.0 ms  S= 3.93  exp x1.05
+  batch    P= 7 m=  64 T=   5507.5 ms  S= 3.29  exp x1.02
+  adaptive P= 8 m=auto T=   4627.7 ms  S= 3.92  exp x1.05
+  batch    P= 8 m=  64 T=   5019.3 ms  S= 3.61  exp x1.02
+  adaptive P= 9 m=auto T=   3971.6 ms  S= 4.56  exp x1.05
+  batch    P= 9 m=  64 T=   4931.8 ms  S= 3.68  exp x1.02
+  adaptive P=10 m=auto T=   3822.8 ms  S= 4.74  exp x1.05
+  batch    P=10 m=  64 T=   4338.3 ms  S= 4.18  exp x1.04
+  adaptive P=11 m=auto T=   3614.9 ms  S= 5.02  exp x1.05
+  batch    P=11 m=  64 T=   4492.7 ms  S= 4.04  exp x1.04
+  adaptive P=12 m=auto T=   3512.5 ms  S= 5.16  exp x1.06
+  batch    P=12 m=  64 T=   3841.4 ms  S= 4.72  exp x1.05
+  adaptive P=16 m=auto T=   5360.9 ms  S= 3.38  exp x1.06
+  batch    P=16 m=  64 T=   5674.2 ms  S= 3.20  exp x1.09
+  adaptive P=24 m=auto T=   6304.8 ms  S= 2.88  exp x1.07
+  batch    P=24 m=  64 T=   6902.8 ms  S= 2.63  exp x1.17
+=== scale_strong terminado en 37.3 min ===
+=== suite scale_weak ===
+[random-1024/s0] V=682,194 E=2,525,882  seq T=132.5 ms cost=1961.60 exp=460,480
+  adaptive P= 1 m=auto T=    149.2 ms  S= 0.89  exp x1.07
+  batch    P= 1 m=  64 T=    155.4 ms  S= 0.85  exp x1.01
+[random-1024/s1] V=681,607 E=2,516,054  seq T=123.1 ms cost=1946.06 exp=415,386
+  adaptive P= 1 m=auto T=    133.6 ms  S= 0.92  exp x1.07
+  batch    P= 1 m=  64 T=    144.5 ms  S= 0.85  exp x1.01
+[random-1448/s0] V=1,363,373 E=5,039,140  seq T=260.9 ms cost=2715.27 exp=808,430
+  adaptive P= 2 m=auto T=    182.3 ms  S= 1.43  exp x1.08
+  batch    P= 2 m=  64 T=    223.2 ms  S= 1.17  exp x1.03
+[random-1448/s1] V=1,362,742 E=5,033,354  seq T=253.3 ms cost=2703.63 exp=795,900
+  adaptive P= 2 m=auto T=    155.3 ms  S= 1.63  exp x1.06
+  batch    P= 2 m=  64 T=    166.4 ms  S= 1.52  exp x1.03
+[random-1774/s0] V=2,045,939 E=7,560,674  seq T=390.4 ms cost=3319.38 exp=1,178,907
+  adaptive P= 3 m=auto T=    192.5 ms  S= 2.03  exp x1.07
+  batch    P= 3 m=  64 T=    204.8 ms  S= 1.91  exp x1.05
+[random-1774/s1] V=2,045,590 E=7,557,464  seq T=420.6 ms cost=3331.90 exp=1,280,866
+  adaptive P= 3 m=auto T=    202.8 ms  S= 2.07  exp x1.07
+  batch    P= 3 m=  64 T=    213.8 ms  S= 1.97  exp x1.05
+[random-2048/s0] V=2,726,753 E=10,069,644  seq T=585.0 ms cost=3852.34 exp=1,726,559
+  adaptive P= 4 m=auto T=    284.5 ms  S= 2.06  exp x1.08
+  batch    P= 4 m=  64 T=    299.7 ms  S= 1.95  exp x1.08
+[random-2048/s1] V=2,726,758 E=10,080,622  seq T=577.0 ms cost=3858.40 exp=1,704,154
+  adaptive P= 4 m=auto T=    279.0 ms  S= 2.07  exp x1.08
+  batch    P= 4 m=  64 T=    297.6 ms  S= 1.94  exp x1.07
+[random-2290/s0] V=3,408,861 E=12,592,628  seq T=773.4 ms cost=4317.72 exp=2,183,855
+  adaptive P= 5 m=auto T=    331.8 ms  S= 2.33  exp x1.07
+  batch    P= 5 m=  64 T=    358.1 ms  S= 2.16  exp x1.08
+[random-2290/s1] V=3,409,513 E=12,604,878  seq T=724.0 ms cost=4293.38 exp=2,061,681
+  adaptive P= 5 m=auto T=    321.8 ms  S= 2.25  exp x1.08
+  batch    P= 5 m=  64 T=    337.9 ms  S= 2.14  exp x1.08
+[random-2508/s0] V=4,088,143 E=15,110,546  seq T=935.4 ms cost=4721.30 exp=2,591,480
+  adaptive P= 6 m=auto T=    376.1 ms  S= 2.49  exp x1.08
+  batch    P= 6 m=  64 T=    383.4 ms  S= 2.44  exp x1.11
+[random-2508/s1] V=4,089,237 E=15,115,052  seq T=935.6 ms cost=4709.55 exp=2,451,001
+  adaptive P= 6 m=auto T=    373.9 ms  S= 2.50  exp x1.08
+  batch    P= 6 m=  64 T=    374.4 ms  S= 2.50  exp x1.10
+[random-2709/s0] V=4,769,647 E=17,629,476  seq T=1081.2 ms cost=5102.00 exp=2,911,372
+  adaptive P= 7 m=auto T=    442.6 ms  S= 2.44  exp x1.08
+  batch    P= 7 m=  64 T=    463.6 ms  S= 2.33  exp x1.13
+[random-2709/s1] V=4,770,147 E=17,630,344  seq T=1144.7 ms cost=5146.52 exp=3,050,805
+  adaptive P= 7 m=auto T=    412.5 ms  S= 2.77  exp x1.08
+  batch    P= 7 m=  64 T=    431.2 ms  S= 2.65  exp x1.14
+[random-2896/s0] V=5,450,627 E=20,145,314  seq T=1229.5 ms cost=5411.58 exp=3,239,805
+  adaptive P= 8 m=auto T=    437.8 ms  S= 2.81  exp x1.08
+  batch    P= 8 m=  64 T=    451.2 ms  S= 2.73  exp x1.13
+[random-2896/s1] V=5,452,132 E=20,159,954  seq T=1362.6 ms cost=5425.49 exp=3,319,653
+  adaptive P= 8 m=auto T=    444.9 ms  S= 3.06  exp x1.07
+  batch    P= 8 m=  64 T=    460.5 ms  S= 2.96  exp x1.12
+[random-3072/s0] V=6,133,562 E=22,673,830  seq T=1536.5 ms cost=5774.86 exp=3,987,718
+  adaptive P= 9 m=auto T=    504.2 ms  S= 3.05  exp x1.07
+  batch    P= 9 m=  64 T=    518.9 ms  S= 2.96  exp x1.15
+[random-3072/s1] V=6,134,559 E=22,678,008  seq T=1475.5 ms cost=5807.13 exp=3,846,164
+  adaptive P= 9 m=auto T=    565.7 ms  S= 2.61  exp x1.07
+  batch    P= 9 m=  64 T=    559.0 ms  S= 2.64  exp x1.16
+[random-3238/s0] V=6,814,279 E=25,179,658  seq T=1627.1 ms cost=6030.48 exp=4,064,784
+  adaptive P=10 m=auto T=    647.7 ms  S= 2.51  exp x1.08
+  batch    P=10 m=  64 T=    633.7 ms  S= 2.57  exp x1.18
+[random-3238/s1] V=6,815,588 E=25,193,032  seq T=1658.7 ms cost=6083.29 exp=4,221,573
+  adaptive P=10 m=auto T=    542.3 ms  S= 3.06  exp x1.07
+  batch    P=10 m=  64 T=    544.3 ms  S= 3.05  exp x1.18
+[random-3396/s0] V=7,495,483 E=27,700,284  seq T=1804.8 ms cost=6363.44 exp=4,552,933
+  adaptive P=11 m=auto T=    552.7 ms  S= 3.27  exp x1.08
+  batch    P=11 m=  64 T=    556.1 ms  S= 3.25  exp x1.21
+[random-3396/s1] V=7,496,164 E=27,717,874  seq T=1864.6 ms cost=6375.32 exp=4,682,116
+  adaptive P=11 m=auto T=    559.4 ms  S= 3.33  exp x1.07
+  batch    P=11 m=  64 T=    564.1 ms  S= 3.31  exp x1.19
+[random-3547/s0] V=8,176,817 E=30,223,324  seq T=2077.9 ms cost=6653.79 exp=5,094,855
+  adaptive P=12 m=auto T=    788.6 ms  S= 2.63  exp x1.08
+  batch    P=12 m=  64 T=    609.0 ms  S= 3.41  exp x1.22
+[random-3547/s1] V=8,177,223 E=30,223,314  seq T=2215.6 ms cost=6647.90 exp=5,056,080
+  adaptive P=12 m=auto T=    674.9 ms  S= 3.28  exp x1.07
+  batch    P=12 m=  64 T=    674.7 ms  S= 3.28  exp x1.23
+[random-4096/s0] V=10,904,197 E=40,300,278  seq T=2906.8 ms cost=7681.29 exp=6,772,177
+  adaptive P=16 m=auto T=   1290.9 ms  S= 2.25  exp x1.08
+  batch    P=16 m=  64 T=   1239.6 ms  S= 2.35  exp x1.30
+[random-4096/s1] V=10,904,625 E=40,304,254  seq T=2868.3 ms cost=7662.97 exp=6,658,890
+  adaptive P=16 m=auto T=   1247.0 ms  S= 2.30  exp x1.08
+  batch    P=16 m=  64 T=   1463.7 ms  S= 1.96  exp x1.30
+[random-5017/s0] V=16,361,375 E=60,508,476  seq T=4774.5 ms cost=9386.55 exp=10,005,686
+  adaptive P=24 m=auto T=   2224.1 ms  S= 2.15  exp x1.08
+  batch    P=24 m=  64 T=   2172.6 ms  S= 2.20  exp x1.42
+[random-5017/s1] V=16,362,684 E=60,507,262  seq T=4750.4 ms cost=9363.12 exp=9,919,351
+  adaptive P=24 m=auto T=   2211.0 ms  S= 2.15  exp x1.08
+  batch    P=24 m=  64 T=   2283.0 ms  S= 2.08  exp x1.41
+[random-2048/s0] V=2,726,753 E=10,069,644  seq T=583.6 ms cost=3852.34 exp=1,726,559
+  adaptive P= 1 m=auto T=    636.7 ms  S= 0.92  exp x1.04
+  batch    P= 1 m=  64 T=    659.6 ms  S= 0.88  exp x1.00
+[random-2048/s1] V=2,726,758 E=10,080,622  seq T=572.4 ms cost=3858.40 exp=1,704,154
+  adaptive P= 1 m=auto T=    625.7 ms  S= 0.91  exp x1.04
+  batch    P= 1 m=  64 T=    654.2 ms  S= 0.87  exp x1.00
+[random-2896/s0] V=5,450,627 E=20,145,314  seq T=1212.9 ms cost=5411.58 exp=3,239,805
+  adaptive P= 2 m=auto T=    749.4 ms  S= 1.62  exp x1.05
+  batch    P= 2 m=  64 T=    803.4 ms  S= 1.51  exp x1.01
+[random-2896/s1] V=5,452,132 E=20,159,954  seq T=1240.9 ms cost=5425.49 exp=3,319,653
+  adaptive P= 2 m=auto T=    735.1 ms  S= 1.69  exp x1.05
+  batch    P= 2 m=  64 T=    830.6 ms  S= 1.49  exp x1.01
+[random-3547/s0] V=8,176,817 E=30,223,324  seq T=2132.2 ms cost=6653.79 exp=5,094,855
+  adaptive P= 3 m=auto T=    986.3 ms  S= 2.16  exp x1.05
+  batch    P= 3 m=  64 T=   1178.1 ms  S= 1.81  exp x1.01
+[random-3547/s1] V=8,177,223 E=30,223,314  seq T=2058.3 ms cost=6647.90 exp=5,056,080
+  adaptive P= 3 m=auto T=    897.0 ms  S= 2.29  exp x1.05
+  batch    P= 3 m=  64 T=    979.7 ms  S= 2.10  exp x1.01
+[random-4096/s0] V=10,904,197 E=40,300,278  seq T=2908.0 ms cost=7681.29 exp=6,772,177
+  adaptive P= 4 m=auto T=   1173.9 ms  S= 2.48  exp x1.06
+  batch    P= 4 m=  64 T=   1342.2 ms  S= 2.17  exp x1.03
+[random-4096/s1] V=10,904,625 E=40,304,254  seq T=2971.3 ms cost=7662.97 exp=6,658,890
+  adaptive P= 4 m=auto T=   1157.6 ms  S= 2.57  exp x1.05
+  batch    P= 4 m=  64 T=   1473.5 ms  S= 2.02  exp x1.02
+[random-4579/s0] V=13,629,368 E=50,390,372  seq T=3841.8 ms cost=8606.60 exp=8,455,985
+  adaptive P= 5 m=auto T=   1302.5 ms  S= 2.95  exp x1.05
+  batch    P= 5 m=  64 T=   1558.7 ms  S= 2.46  exp x1.03
+[random-4579/s1] V=13,628,661 E=50,386,718  seq T=3812.4 ms cost=8573.42 exp=8,371,564
+  adaptive P= 5 m=auto T=   1474.3 ms  S= 2.59  exp x1.06
+  batch    P= 5 m=  64 T=   1602.2 ms  S= 2.38  exp x1.03
+[random-5017/s0] V=16,361,375 E=60,508,476  seq T=4775.9 ms cost=9386.55 exp=10,005,686
+  adaptive P= 6 m=auto T=   1569.1 ms  S= 3.04  exp x1.06
+  batch    P= 6 m=  64 T=   1779.9 ms  S= 2.68  exp x1.03
+[random-5017/s1] V=16,362,684 E=60,507,262  seq T=4974.8 ms cost=9363.12 exp=9,919,351
+  adaptive P= 6 m=auto T=   1564.0 ms  S= 3.18  exp x1.06
+  batch    P= 6 m=  64 T=   1788.3 ms  S= 2.78  exp x1.03
+[random-5418/s0] V=19,081,094 E=70,557,782  seq T=5887.2 ms cost=10160.26 exp=11,860,386
+  adaptive P= 7 m=auto T=   1706.6 ms  S= 3.45  exp x1.06
+  batch    P= 7 m=  64 T=   1965.6 ms  S= 3.00  exp x1.03
+[random-5418/s1] V=19,083,390 E=70,580,588  seq T=6246.4 ms cost=10169.10 exp=11,928,728
+  adaptive P= 7 m=auto T=   1721.7 ms  S= 3.63  exp x1.06
+  batch    P= 7 m=  64 T=   1975.9 ms  S= 3.16  exp x1.04
+[random-5793/s0] V=21,812,271 E=80,651,740  seq T=7119.5 ms cost=10815.35 exp=13,418,972
+  adaptive P= 8 m=auto T=   1897.0 ms  S= 3.75  exp x1.06
+  batch    P= 8 m=  64 T=   2033.0 ms  S= 3.50  exp x1.04
+[random-5793/s1] V=21,815,337 E=80,659,706  seq T=6878.6 ms cost=10837.42 exp=13,296,166
+  adaptive P= 8 m=auto T=   1870.7 ms  S= 3.68  exp x1.06
+  batch    P= 8 m=  64 T=   2369.0 ms  S= 2.90  exp x1.04
+[random-6144/s0] V=24,536,120 E=90,710,494  seq T=7998.5 ms cost=11501.46 exp=14,933,470
+  adaptive P= 9 m=auto T=   1939.9 ms  S= 4.12  exp x1.06
+  batch    P= 9 m=  64 T=   2241.9 ms  S= 3.57  exp x1.05
+[random-6144/s1] V=24,541,067 E=90,771,318  seq T=8465.9 ms cost=11558.15 exp=15,718,764
+  adaptive P= 9 m=auto T=   2037.6 ms  S= 4.15  exp x1.06
+  batch    P= 9 m=  64 T=   2331.1 ms  S= 3.63  exp x1.05
+[random-6476/s0] V=27,259,356 E=100,807,576  seq T=9677.1 ms cost=12111.38 exp=16,795,584
+  adaptive P=10 m=auto T=   2081.0 ms  S= 4.65  exp x1.06
+  batch    P=10 m=  64 T=   2354.5 ms  S= 4.11  exp x1.06
+[random-6476/s1] V=27,263,883 E=100,831,210  seq T=9731.9 ms cost=12124.85 exp=16,836,517
+  adaptive P=10 m=auto T=   2092.3 ms  S= 4.65  exp x1.06
+  batch    P=10 m=  64 T=   2372.2 ms  S= 4.10  exp x1.06
+[random-6792/s0] V=29,984,720 E=110,889,348  seq T=11521.0 ms cost=12761.81 exp=19,033,666
+  adaptive P=11 m=auto T=   2318.6 ms  S= 4.97  exp x1.06
+  batch    P=11 m=  64 T=   2579.9 ms  S= 4.47  exp x1.06
+[random-6792/s1] V=29,988,868 E=110,899,052  seq T=11192.8 ms cost=12724.14 exp=18,547,818
+  adaptive P=11 m=auto T=   2250.3 ms  S= 4.97  exp x1.06
+  batch    P=11 m=  64 T=   2518.4 ms  S= 4.44  exp x1.06
+[random-7094/s0] V=32,708,635 E=120,936,742  seq T=12207.5 ms cost=13252.21 exp=20,240,976
+  adaptive P=12 m=auto T=   2491.1 ms  S= 4.90  exp x1.06
+  batch    P=12 m=  64 T=   2921.4 ms  S= 4.18  exp x1.06
+[random-7094/s1] V=32,714,858 E=120,994,018  seq T=12112.0 ms cost=13279.35 exp=20,274,731
+  adaptive P=12 m=auto T=   2875.7 ms  S= 4.21  exp x1.06
+  batch    P=12 m=  64 T=   3047.8 ms  S= 3.97  exp x1.06
+[random-8192/s0] V=43,615,381 E=161,269,076  seq T=18109.1 ms cost=15335.09 exp=27,082,512
+  adaptive P=16 m=auto T=   5009.9 ms  S= 3.61  exp x1.06
+  batch    P=16 m=  64 T=   5715.3 ms  S= 3.17  exp x1.09
+[random-8192/s1] V=43,626,654 E=161,343,682  seq T=18320.1 ms cost=15337.62 exp=27,111,372
+  adaptive P=16 m=auto T=   4995.9 ms  S= 3.67  exp x1.06
+  batch    P=16 m=  64 T=   5695.9 ms  S= 3.22  exp x1.09
+=== scale_weak terminado en 26.4 min ===

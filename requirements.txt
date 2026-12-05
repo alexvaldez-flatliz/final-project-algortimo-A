@@ -1,0 +1,9 @@
+numpy>=2.0
+numba>=0.60
+pandas>=2.0
+matplotlib>=3.8
+psutil>=5.9
+# solo para descargar la red vial real de OpenStreetMap (scripts/download_data.py):
+osmnx>=2.0
+# solo para exportar las tablas a Excel (scripts/tables.py):
+openpyxl>=3.1
